@@ -1,0 +1,480 @@
+local partTable = {
+    {CFrame = CFrame.new(167.5, 0.20000267, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 8.20000267, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 8.20001602, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 0.200002193, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 8.20001221, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 0.200006008, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 24.2000179, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 16.2000122, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 24.2000141, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 16.2000122, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 40.2000084, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 32.2000237, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 40.2000046, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 32.200016, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 120.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 112.200005, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 104.20002, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 96.2000046, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 88.2000046, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 80.2000046, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 72.1999893, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 64.2000046, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 56.2000008, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 48.1999969, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 64.2000046, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 56.2000008, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 48.2000008, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 88.2000046, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 80.2000046, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 72.1999893, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 112.200005, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 104.200005, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 96.2000046, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(-31.5, 120.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 120.199982, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 112.199997, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 104.199997, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 96.1999969, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 88.1999969, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 80.1999969, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 72.1999817, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 64.1999969, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 56.1999969, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 48.1999969, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 40.2000008, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 32.2000122, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 24.2000103, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 16.2000084, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 8.20000839, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 0.200002193, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 120.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 112.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 104.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 96.1999893, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 88.1999893, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 80.1999893, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 72.1999893, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 64.1999969, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 56.1999931, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 48.1999931, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 40.1999969, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 32.2000008, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 24.2000027, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    {CFrame = CFrame.new(167.5, 16.2000027, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+    -- 🔼 VIDROS ACIMA DE 120
+
+{CFrame = CFrame.new(-31.5, 128.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 128.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 128.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 128.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 136.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 136.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 136.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 136.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 144.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 144.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 144.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 144.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 152.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 152.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 152.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 152.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 160.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 160.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 160.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 160.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 168.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 168.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 168.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 168.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 176.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 176.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 176.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 176.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 184.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 184.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 184.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 184.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 192.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 192.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 192.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 192.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 200.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 200.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 200.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 200.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+-- 🔼 +10 NÍVEIS ACIMA DE 200
+
+{CFrame = CFrame.new(-31.5, 208.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 208.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 208.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 208.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 216.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 216.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 216.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 216.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 224.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 224.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 224.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 224.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 232.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 232.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 232.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 232.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 240.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 240.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 240.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 240.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 248.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 248.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 248.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 248.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 256.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 256.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 256.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 256.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 264.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 264.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 264.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 264.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 272.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 272.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 272.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 272.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 280.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 280.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 280.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 280.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 288.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 288.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 288.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 288.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 296.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 296.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 296.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 296.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 304.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 304.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 304.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 304.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 312.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 312.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 312.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 312.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 320.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 320.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 320.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 320.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 328.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 328.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 328.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 328.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 336.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 336.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 336.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 336.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 344.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 344.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 344.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 344.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 352.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 352.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 352.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 352.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 360.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 360.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 360.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 360.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 368.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 368.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 368.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 368.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 376.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 376.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 376.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 376.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 384.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 384.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 384.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 384.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 392.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 392.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 392.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 392.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 400.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 400.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 400.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 400.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 408.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 408.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 408.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 408.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 416.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 416.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 416.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 416.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 424.199989, -137, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(-31.5, 424.199989, -257, 0, 0, 1, 0, 1, 0, -1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 424.199989, -137, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+{CFrame = CFrame.new(167.5, 424.199989, -257, 0, 0, -1, 0, 1, 0, 1, 0, 0), Name = 'GlassPane4'},
+-- 🔼 Próximos 20 níveis acima do último (424.199989)
+{CFrame = CFrame.new(-31.5, 432.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 432.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 432.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 432.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 440.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 440.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 440.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 440.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 448.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 448.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 448.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 448.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 456.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 456.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 456.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 456.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 464.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 464.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 464.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 464.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 472.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 472.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 472.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 472.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 480.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 480.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 480.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 480.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 488.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 488.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 488.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 488.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 496.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 496.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 496.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 496.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 504.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 504.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 504.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 504.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 512.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 512.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 512.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 512.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 520.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 520.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 520.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 520.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 528.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 528.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 528.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 528.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+-- 🔼 Próximos 20 níveis acima do último (528.199989)
+{CFrame = CFrame.new(-31.5, 536.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 536.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 536.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 536.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 544.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 544.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 544.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 544.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 552.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 552.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 552.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 552.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 560.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 560.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 560.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 560.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 568.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 568.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 568.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 568.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 576.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 576.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 576.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 576.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 584.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 584.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 584.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 584.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 592.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 592.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 592.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 592.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 600.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 600.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 600.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 600.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 608.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 608.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 608.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 608.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 616.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 616.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 616.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 616.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+
+{CFrame = CFrame.new(-31.5, 624.199989, -137, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 624.199989, -257, 0,0,1, 0,1,0, -1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 624.199989, -137, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 624.199989, -257, 0,0,-1, 0,1,0, 1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 632.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 632.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 632.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 632.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 640.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 640.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 640.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 640.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 648.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 648.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 648.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 648.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 656.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 656.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 656.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 656.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 664.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 664.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 664.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 664.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 672.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 672.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 672.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 672.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 680.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 680.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 680.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 680.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 688.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 688.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 688.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 688.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 696.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 696.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 696.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 696.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 704.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 704.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 704.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 704.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 712.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 712.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 712.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 712.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 720.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 720.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 720.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 720.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 728.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 728.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 728.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 728.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 736.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 736.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 736.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 736.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 744.199989, -137, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(-31.5, 744.199989, -257, 0,0,1,0,1,0,-1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 744.199989, -137, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+{CFrame = CFrame.new(167.5, 744.199989, -257, 0,0,-1,0,1,0,1,0,0), Name='GlassPane4'},
+}
+
+
+
+local previewFolder = workspace:FindFirstChild("BuildsStructures") or Instance.new("Folder", workspace)
+
+previewFolder.Name = "BuildsStructures"
+
+
+
+for _, v in pairs(partTable) do
+
+    local part = game.ReplicatedStorage.ClientItemInfo:FindFirstChild(v.Name):FindFirstChildOfClass('Model'):Clone()
+
+    part.Parent = previewFolder
+
+    part:SetPrimaryPartCFrame(v.CFrame)
+
+    part.Name = v.Name
+
+    local treeValue = Instance.new("StringValue", part)
+
+    treeValue.Name = "PurchasedBoxItemName"
+
+    treeValue.Value = v.Name
+
+
+
+    for _, _Part in pairs(part:GetChildren()) do
+
+        if _Part:IsA('BasePart') and _Part.Transparency == 0 then
+
+            _Part.Transparency = 0.6
+
+        end
+
+    end
+
+end
+
